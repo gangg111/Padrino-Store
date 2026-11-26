@@ -3,90 +3,82 @@
 </p>
 
 <p align="center">
-  <b>El catálogo de juegos que va derecho a tu PS5 — sin PC, sin vueltas.</b>
+  <b>Katalog gier, który trafia prosto na Twoje PS5: bez PC, bez kombinowania.</b>
 </p>
 
 <p align="center">
-  <a href="https://github.com/B4ckd0orl/Padrino-Store/releases/latest"><img src="https://img.shields.io/github/v/release/B4ckd0orl/Padrino-Store?style=for-the-badge&label=release&labelColor=1e1e1e&color=e09f3e" alt="Última release" width="170"></a>
-  <a href="https://github.com/B4ckd0orl/Padrino-Store/releases"><img src="https://img.shields.io/github/downloads/B4ckd0orl/Padrino-Store/total?style=for-the-badge&label=downloads&labelColor=1e1e1e&color=e09f3e" alt="Descargas totales" width="185"></a>
-  <a href="https://github.com/B4ckd0orl/Padrino-Store/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/B4ckd0orl/Padrino-Store/build.yml?branch=main&style=for-the-badge&label=build&labelColor=1e1e1e&color=e09f3e" alt="Estado del build" width="160"></a>
+  <a href="https://github.com/B4ckd0orl/Padrino-Store/releases/latest"><img src="https://img.shields.io/github/v/release/B4ckd0orl/Padrino-Store?style=for-the-badge&label=release&labelColor=1e1e1e&color=e09f3e" alt="Najnowsze wydanie" width="170"></a>
+  <a href="https://github.com/B4ckd0orl/Padrino-Store/releases"><img src="https://img.shields.io/github/downloads/B4ckd0orl/Padrino-Store/total?style=for-the-badge&label=downloads&labelColor=1e1e1e&color=e09f3e" alt="Łączna liczba pobrań" width="185"></a>
+  <a href="https://github.com/B4ckd0orl/Padrino-Store/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/B4ckd0orl/Padrino-Store/build.yml?branch=main&style=for-the-badge&label=build&labelColor=1e1e1e&color=e09f3e" alt="Stan kompilacji" width="160"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/B4ckd0orl/Padrino-Store/releases/latest/download/PadrinoStore.exfat"><img src="https://img.shields.io/badge/Descargar-PadrinoStore.exfat-e09f3e?style=for-the-badge&labelColor=1e1e1e&color=1e1e1e" alt="Descargar PadrinoStore.exfat" width="400"></a>
+  <a href="https://github.com/B4ckd0orl/Padrino-Store/releases/latest/download/PadrinoStore.exfat"><img src="https://img.shields.io/badge/Pobierz-PadrinoStore.exfat-e09f3e?style=for-the-badge&labelColor=1e1e1e&color=1e1e1e" alt="Pobierz PadrinoStore.exfat" width="400"></a>
   <br>
-  <sub>Imagen para instalación con ShadowMount+ · También disponible <a href="https://github.com/B4ckd0orl/Padrino-Store/releases/latest/download/update-app.zip"><b>update-app.zip</b></a> para instalación por carpeta</sub>
+  <sub>Obraz do instalacji przez ShadowMount+ · Dostępny też <a href="https://github.com/B4ckd0orl/Padrino-Store/releases/latest/download/update-app.zip"><b>update-app.zip</b></a> do instalacji jako folder</sub>
 </p>
 
----
+### Co to jest
 
-## Qué es
+Padrino Store to aplikacja homebrew na PS5, która działa jak sklep z grami: przeglądasz katalog ponad 2400 tytułów z okładkami, ocenami i filtrami i pobierasz je prosto na dysk konsoli. Bez pośredniczącego PC, bez dodatkowych kroków.
 
-Padrino Store es una aplicación homebrew para PS5 que funciona como tienda de juegos: navegás un catálogo de más de 2.400 títulos con portadas, puntuaciones y filtros, y los descargás directo al disco de la consola. Sin PC intermedia, sin pasos extra.
-
----
-
-## Características
+### Funkcje
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>2.400+ juegos</b><br>
-      Catálogo con portadas, Metacritic, tamaño y filtros por plataforma, estado y género. Curaduría editorial y destacados semanales.
+      <b>Ponad 2400 gier</b><br>
+      Katalog z okładkami, ocenami Metacritic, rozmiarem i filtrami według platformy, stanu i gatunku. Wybór redakcji i cotygodniowe wyróżnienia.
     </td>
     <td width="50%" valign="top">
-      <b>Descargas nativas</b><br>
-      Directo al disco interno o a USB. Velocidad en vivo, gráficos de actividad, pausa/reanudar y cola con prioridad.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Multi-host con fallback</b><br>
-      Cada juego trae varias fuentes. Si una cae, la app prueba la siguiente automáticamente.
-    </td>
-    <td width="50%" valign="top">
-      <b>Favoritos y búsqueda</b><br>
-      Wishlist persistente, historial de búsquedas y limpieza de archivos desde la pestaña Archivos.
+      <b>Natywne pobieranie</b><br>
+      Prosto na dysk wewnętrzny albo USB. Prędkość na żywo, wykresy aktywności, pauza i wznawianie oraz kolejka z priorytetami.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b>17 idiomas</b><br>
-      Español, English, Deutsch, Français, Português (Brasil y Portugal), русский, 日本語, 中文 (simplificado y tradicional), العربية, हिन्दी, Bahasa Indonesia, Italiano, فارسی, اردو y Bangla.
+      <b>Wiele serwerów z zapasem</b><br>
+      Każda gra ma kilka źródeł. Gdy jedno padnie, aplikacja sama próbuje następnego.
     </td>
     <td width="50%" valign="top">
-      <b>Actualización en-app</b><br>
-      Cuando sale versión nueva, la app te avisa. Tocás Install, se cierra sola y ya estás actualizado. Funciona con instalación por imagen y por carpeta.
+      <b>Ulubione i wyszukiwanie</b><br>
+      Trwała lista życzeń, historia wyszukiwań i sprzątanie plików z karty Pliki.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>17 języków</b><br>
+      Español, English, Deutsch, Français, Português (Brasil i Portugal), русский, 日本語, 中文 (uproszczony i tradycyjny), العربية, हिन्दी, Bahasa Indonesia, Italiano, فارسی, اردو i Bangla.
+    </td>
+    <td width="50%" valign="top">
+      <b>Aktualizacja w aplikacji</b><br>
+      Gdy wyjdzie nowa wersja, aplikacja Cię powiadomi. Stukasz Install, aplikacja sama się zamyka i masz już nową wersję. Działa przy instalacji z obrazu i jako folder.
     </td>
   </tr>
 </table>
 
----
+### Wymagania
 
-## Requisitos
+- **PS5 z jailbreakiem**, na którym działa
+  **[ShadowMount+](https://github.com/drakmor/ShadowMountPlus)** (do instalacji z obrazu `.exfat`),
+  albo dostęp przez FTP do `/data/` (do instalacji jako folder).
+- **Pendrive sformatowany w exFAT** (tylko dla metody z obrazem).
 
-- **PS5 con jailbreak** corriendo
-  **[ShadowMount+](https://github.com/drakmor/ShadowMountPlus)** (para instalación por imagen `.exfat`),
-  o acceso FTP a `/data/` (para instalación por carpeta).
-- Un **pendrive exFAT** (solo para el método por imagen).
+### Instalacja
 
----
-
-## Instalación
-
-Elegí el método según cómo quieras instalar:
+Wybierz metodę w zależności od tego, jak chcesz instalować:
 
 <details>
-<summary><b>Método A — Imagen .exfat con ShadowMount+ (recomendado)</b></summary>
+<summary><b>Metoda A: obraz .exfat przez ShadowMount+ (zalecana)</b></summary>
 
 <br>
 
-1. **Descargá `PadrinoStore.exfat`** desde la
-   [última release](https://github.com/B4ckd0orl/Padrino-Store/releases/latest).
-   Es el único archivo que necesitás: no lo descomprimas ni le cambies la extensión.
+1. **Pobierz `PadrinoStore.exfat`** z
+   [najnowszego wydania](https://github.com/B4ckd0orl/Padrino-Store/releases/latest).
+   To jedyny plik, którego potrzebujesz: nie rozpakowuj go i nie zmieniaj mu rozszerzenia.
 
-2. **Copialo a un pendrive exFAT**, dentro de una carpeta llamada exactamente `homebrew`
-   en la raíz del disco:
+2. **Skopiuj go na pendrive exFAT**, do folderu o nazwie dokładnie `homebrew`
+   w katalogu głównym dysku:
 
    ```text
    Pendrive
@@ -94,28 +86,28 @@ Elegí el método según cómo quieras instalar:
        └── PadrinoStore.exfat
    ```
 
-3. **Conectá el pendrive a la PS5.** ShadowMount+ detecta el archivo solo, lo monta e
-   instala; te avisa con una notificación cuando termina.
+3. **Podłącz pendrive do PS5.** ShadowMount+ sam wykryje plik, zamontuje go
+   i zainstaluje; po zakończeniu pokaże powiadomienie.
 
-4. **Abrí Padrino Store desde la pantalla de inicio.**
+4. **Otwórz Padrino Store z ekranu głównego.**
 
 > [!TIP]
-> ¿Preferís FTP? Subí el `.exfat` al interior de la consola, también a una carpeta
+> Wolisz FTP? Wgraj plik `.exfat` na dysk konsoli, również do folderu
 > `homebrew`: `/data/homebrew/PadrinoStore.exfat`.
 
 </details>
 
 <details>
-<summary><b>Método B — Carpeta por FTP</b></summary>
+<summary><b>Metoda B: folder przez FTP</b></summary>
 
 <br>
 
-1. **Descargá `update-app.zip`** desde la
-   [última release](https://github.com/B4ckd0orl/Padrino-Store/releases/latest).
+1. **Pobierz `update-app.zip`** z
+   [najnowszego wydania](https://github.com/B4ckd0orl/Padrino-Store/releases/latest).
 
-2. **Conectate por FTP** a tu PS5 y navegá a `/data/homebrew/`.
+2. **Połącz się przez FTP** z PS5 i przejdź do `/data/homebrew/`.
 
-3. **Extraé el zip** ahí dentro. Debe quedar una carpeta `PPSA99059` con su `eboot.bin`:
+3. **Rozpakuj tam archiwum zip.** Ma powstać folder `PPSA99059` z plikiem `eboot.bin`:
 
    ```text
    /data/homebrew/
@@ -126,121 +118,113 @@ Elegí el método según cómo quieras instalar:
        └── ...
    ```
 
-4. **Abrí Padrino Store desde la pantalla de inicio** (o desde tu launcher de homebrew).
+4. **Otwórz Padrino Store z ekranu głównego** (albo ze swojego launchera homebrew).
 
 </details>
 
----
+### Aktualizacje
 
-## Actualizaciones
+Ręcznie instalujesz ją tylko raz. Potem, gdy wyjdzie nowa wersja, aplikacja powiadomi Cię
+o tym kilka sekund po starcie:
 
-La instalás a mano una sola vez. Después, cuando sale versión nueva, la app te lo avisa
-segundos después de arrancar:
+1. Otworzy się okno z listą zmian. Stuknij **Install**.
+2. Aplikacja pobierze paczkę, sprawdzi ją i nadpisze nią starą wersję.
+3. Sama się zamknie. Otwórz ją ponownie i masz już nową wersję.
 
-1. Se abre un diálogo con el changelog. Tocá **Install**.
-2. La app descarga el paquete, lo verifica y lo coloca encima de la versión vieja.
-3. Se cierra sola. Volvé a abrirla y ya estás en la nueva.
+Działa tak samo przy instalacji z obrazu i jako folder. Potrzeba około **600 MB wolnego
+miejsca** na dysku, na którym jest zainstalowana.
 
-Funciona igual para instalación por imagen y por carpeta. Necesita unos **600 MB libres**
-en el disco donde está instalada.
+### Funkcje wewnętrzne
 
----
+- **Kopia zapasowa**: wyeksportuj listę życzeń, historię wyszukiwań i ulubione do pliku JSON; zaimportujesz je w dowolnej chwili w Ustawienia → Dane.
+- **Limit prędkości**: ustaw w Ustawieniach górną granicę pobierania, żeby zostawić pasmo innym urządzeniom.
+- **Interfejs konsoli**: przeprojektowane Pobieranie i Ustawienia z kartami, animacjami i panelem aktywności na żywo.
 
-## Funciones internas
-
-- **Backup**: exportá wishlist, historial de búsquedas y favoritos a un archivo JSON; importalos cuando quieras desde Ajustes → Datos.
-- **Límite de velocidad**: elegí un tope de descarga desde Ajustes para dejar ancho de banda a otros dispositivos.
-- **Interfaz de consola**: Descargas y Ajustes rediseñados con tarjetas, animaciones y panel de actividad en tiempo real.
-
----
-
-## Solución de problemas
+### Rozwiązywanie problemów
 
 <details>
-<summary><b>No veo el icono en la pantalla de inicio</b></summary>
+<summary><b>Nie widzę ikony na ekranie głównym</b></summary>
 
 <br>
 
-- Confirmá que **ShadowMount+ esté corriendo** (aparece su notificación al iniciar).
-- La carpeta tiene que llamarse **`homebrew`**, en minúsculas y en la **raíz** del pendrive.
-- Revisá que el archivo termine en **`.exfat`**: si tu PC esconde extensiones puede haberte
-  quedado `PadrinoStore.exfat.zip`, y eso no se instala.
-- Esperá un minuto: ShadowMount+ espera a que termine de copiarse antes de montar.
+- Upewnij się, że **ShadowMount+ działa** (przy starcie pokazuje swoje powiadomienie).
+- Folder musi nazywać się **`homebrew`**, małymi literami, i leżeć w **katalogu głównym** pendrive'a.
+- Sprawdź, czy plik kończy się na **`.exfat`**: jeśli Twój PC ukrywa rozszerzenia, mógł Ci
+  zostać `PadrinoStore.exfat.zip`, a taki plik się nie zainstaluje.
+- Odczekaj minutę: ShadowMount+ czeka, aż plik skończy się kopiować, zanim go zamontuje.
 
 </details>
 
 <details>
-<summary><b>Instalé por carpeta y no arranca</b></summary>
+<summary><b>Zainstalowałem jako folder i nie startuje</b></summary>
 
 <br>
 
-- Verificá que la carpeta se llame **`PPSA99059`** (no `update-app` ni otra).
-- Confirmá que **`eboot.bin`** esté en la raíz de esa carpeta, no en un subdirectorio.
-- Revisá permisos: el FTP debe haber copiado con lectura/escritura.
+- Sprawdź, czy folder nazywa się **`PPSA99059`** (a nie `update-app` ani inaczej).
+- Upewnij się, że **`eboot.bin`** leży w katalogu głównym tego folderu, a nie w podkatalogu.
+- Sprawdź uprawnienia: FTP musi skopiować pliki z prawem odczytu i zapisu.
 
 </details>
 
 <details>
-<summary><b>Padrino Store abre pero la página no carga</b></summary>
+<summary><b>Padrino Store się otwiera, ale strona się nie ładuje</b></summary>
 
 <br>
 
-- Suele ser una copia dañada o incompleta de **`PadrinoStore.exfat`**. Borrá el archivo de
-  la carpeta `homebrew` **y** el icono de la pantalla de inicio (como arriba), y descargalo
-  otra vez desde la [última release](https://github.com/B4ckd0orl/Padrino-Store/releases/latest).
-- Copialo de nuevo con **PS5Upload** (o el método que uses) y comprobá que el tamaño del
-  archivo coincida con el que figura en GitHub.
+- Zwykle to uszkodzona albo niepełna kopia **`PadrinoStore.exfat`**. Usuń plik z folderu
+  `homebrew` **oraz** ikonę z ekranu głównego (jak wyżej) i pobierz go ponownie
+  z [najnowszego wydania](https://github.com/B4ckd0orl/Padrino-Store/releases/latest).
+- Skopiuj go jeszcze raz przez **PS5Upload** (albo metodą, której używasz) i sprawdź, czy rozmiar
+  pliku zgadza się z podanym na GitHubie.
 
 </details>
 
 <details>
-<summary><b>Después de actualizar me sigue mostrando la versión vieja</b></summary>
+<summary><b>Po aktualizacji dalej widzę starą wersję</b></summary>
 
 <br>
 
-La versión nueva ya está instalada, pero la consola todavía tiene la vieja cargada.
-**Reiniciá la consola** y abrí la app de nuevo.
+Nowa wersja jest już zainstalowana, ale konsola wciąż ma w pamięci starą.
+**Uruchom konsolę ponownie** i otwórz aplikację jeszcze raz.
 
 </details>
 
 <details>
-<summary><b>La actualización dice que no hay espacio</b></summary>
+<summary><b>Aktualizacja mówi, że brakuje miejsca</b></summary>
 
 <br>
 
-Se descarga al lado de la app instalada: liberá unos 600 MB en ese disco y reintentá.
-Cuando pasa esto, todavía no se cambió nada.
+Paczka pobiera się obok zainstalowanej aplikacji: zwolnij około 600 MB na tym dysku i spróbuj ponownie.
+Gdy to się zdarzy, nic jeszcze nie zostało zmienione.
 
 </details>
 
 <details>
-<summary><b>¿Cómo la desinstalo?</b></summary>
+<summary><b>Jak ją odinstalować?</b></summary>
 
 <br>
 
-**Por imagen**: borrá `PadrinoStore.exfat` de la carpeta `homebrew` **primero**, y después
-borrá el icono de la pantalla de inicio. Al revés ShadowMount+ vuelve a encontrar el archivo
-y te repone el icono.
+**Z obrazu**: **najpierw** usuń `PadrinoStore.exfat` z folderu `homebrew`, a potem
+usuń ikonę z ekranu głównego. W odwrotnej kolejności ShadowMount+ znów znajdzie plik
+i przywróci ikonę.
 
-**Por carpeta**: borrá la carpeta `PPSA99059` de `/data/homebrew/` y luego el icono.
+**Jako folder**: usuń folder `PPSA99059` z `/data/homebrew/`, a potem ikonę.
 
 </details>
 
----
-
-## Compilálo vos
+### Zbuduj sam
 
 <details>
-<summary><b>Estructura del repo</b></summary>
+<summary><b>Struktura repozytorium</b></summary>
 
 <br>
 
-| Carpeta / archivo | Contenido |
+| Folder / plik | Zawartość |
 | --- | --- |
-| `app/` | La aplicación: JSX, estado, assets, datos del catálogo y `app.json` (title id `PPSA99059`) |
-| `ps5-react/` | El framework sobre el que corre |
-| `packaging/make-exfat.sh` | Arma la imagen exFAT que instala ShadowMount+ |
-| `.github/workflows/build.yml` | El build de CI |
+| `app/` | Aplikacja: JSX, stan, zasoby, dane katalogu i `app.json` (title id `PPSA99059`) |
+| `ps5-react/` | Framework, na którym działa |
+| `packaging/make-exfat.sh` | Składa obraz exFAT instalowany przez ShadowMount+ |
+| `.github/workflows/build.yml` | Kompilacja w CI |
 
 </details>
 
@@ -249,23 +233,23 @@ y te repone el icono.
 
 <br>
 
-En CI corre en `ubuntu-24.04` con clang 18. **Cada push a `main`** construye y publica
-una release automáticamente: el tag es `v1.<run_number>` (siempre creciente), y la release
-incluye `PadrinoStore.exfat`, `update.zip` (imagen) y `update-app.zip` (carpeta).
+CI działa na `ubuntu-24.04` z clang 18. **Każdy push do `main`** automatycznie buduje
+i publikuje wydanie: tag to `v1.<run_number>` (zawsze rosnący), a wydanie
+zawiera `PadrinoStore.exfat`, `update.zip` (obraz) i `update-app.zip` (folder).
 
-También podés disparar un build manual desde **Actions → Run workflow** eligiendo
-cualquier rama (útil para hotfix sin tocar `main`).
+Możesz też ręcznie uruchomić kompilację z **Actions → Run workflow**, wybierając
+dowolną gałąź (przydatne do szybkich poprawek bez ruszania `main`).
 
 </details>
 
 <details>
-<summary><b>Build local</b></summary>
+<summary><b>Kompilacja lokalna</b></summary>
 
 <br>
 
-En cualquier Linux con los paquetes del workflow (`clang-18`, `llvm-18`, `cmake`,
+Na dowolnym Linuksie z pakietami z workflow (`clang-18`, `llvm-18`, `cmake`,
 `ninja-build`, `nodejs`, `npm`, `zlib1g-dev`, `build-essential`, `pkg-config`, `unzip`,
-`curl`, `exfatprogs` y Pillow de `ps5-react/requirements.txt`):
+`curl`, `exfatprogs` oraz Pillow z `ps5-react/requirements.txt`):
 
 ```sh
 cd ps5-react
@@ -273,19 +257,17 @@ python3 tools/build_ps5.py --app-dir ../app --llvm /usr/bin
 sudo ../packaging/make-exfat.sh dist/PPSA99059 ../PadrinoStore.exfat
 ```
 
-La imagen es un volumen exFAT con la carpeta de la app en la raíz, clusters de 64 KiB
-y label `PADRINO`.
+Obraz to wolumin exFAT z folderem aplikacji w katalogu głównym, klastrami 64 KiB
+i etykietą `PADRINO`.
 
 </details>
-
----
 
 <p align="center">
   <img src="app/sce_sys/icon0.png" width="72" alt="Padrino Store">
 </p>
 
 <p align="center">
-  <sub>Padrino Store es un proyecto homebrew sin fines de lucro, sin afiliación ni respaldo
-  de Sony Interactive Entertainment. PlayStation y PS5 son marcas de Sony Interactive
+  <sub>Padrino Store to niekomercyjny projekt homebrew, niepowiązany z Sony Interactive Entertainment
+  i niepopierany przez tę firmę. PlayStation i PS5 są znakami towarowymi Sony Interactive
   Entertainment.</sub>
 </p>
